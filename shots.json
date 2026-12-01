@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.png", "query": "?scene=cover&seed=1" },
+  { "name": "2-plant.png", "query": "?scene=plant&seed=1" },
+  { "name": "3-harvest.png", "query": "?scene=harvest&seed=1" },
+  { "name": "4-autumn.png", "query": "?scene=autumn&seed=1" }
+]
